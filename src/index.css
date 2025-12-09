@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-gradient-to-br from-purple-50 to-indigo-50 text-gray-800 antialiased; }
+}
+
+/* Reusable components */
+@layer components {
+  .container-app { @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8; }
+  .card { @apply bg-white/90 backdrop-blur rounded-2xl shadow-lg border border-gray-100 p-6 sm:p-8; }
+
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-primary text-white hover:bg-primaryDark focus-visible:ring-primary; }
+  .btn-ghost { @apply text-primary hover:bg-primary/10; }
+
+  .label { @apply block text-sm font-medium text-gray-700; }
+  .input { @apply w-full rounded-lg border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none; }
+  .select { @apply w-full rounded-lg border border-gray-300 px-3 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none; }
+
+  .tabs { @apply inline-flex rounded-xl bg-gray-100 p-1; }
+  .tab { @apply px-4 py-2 rounded-lg text-sm font-medium text-gray-600 hover:text-gray-900; }
+  .tab-active { @apply bg-white shadow text-gray-900; }
+}

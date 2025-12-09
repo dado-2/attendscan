@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E6C200"/>
+      <stop offset="1" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF6BF"/>
+      <stop offset="1" stop-color="#FFD24D"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <circle cx="64" cy="64" r="56" fill="url(#g2)" stroke="url(#g)" stroke-width="6"/>
+    <path d="M30 72c2-12 12-18 34-18 12 0 18-2 18-8 0-6-7-10-18-10-11 0-20 3-26 8l-8-10c9-8 22-12 36-12 20 0 34 9 34 24 0 17-16 24-36 24-16 0-24 4-26 12h48v12H30V72z" fill="url(#g)"/>
+    <text x="64" y="92" text-anchor="middle" font-family="Segoe UI, Roboto, Arial" font-size="18" font-weight="700" fill="#7A5B00">SADAT ACADEMY</text>
+  </g>
+</svg>

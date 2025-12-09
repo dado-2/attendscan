@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87ceeb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b0e0e6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bgGradient)"/>
+  
+  <!-- Title -->
+  <text x="600" y="60" font-size="48" font-weight="bold" text-anchor="middle" fill="#000">ATTENDANCE MATTERS</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="110" font-size="20" text-anchor="middle" fill="#4a5f7f">GOOD SCHOOL ATTENDANCE MEANS...</text>
+  
+  <!-- Person 1: Preschoolers -->
+  <g transform="translate(100, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#f4a460"/>
+    <ellipse cx="0" cy="15" rx="20" ry="30" fill="#87ceeb"/>
+    <rect x="-8" y="45" width="16" height="20" fill="#deb887"/>
+    <text x="0" y="85" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">PRESCHOOLERS</text>
+    <text x="0" y="105" font-size="11" text-anchor="middle" fill="#333" width="80">Build skills and develop good habits</text>
+  </g>
+  
+  <!-- Person 2: Elementary -->
+  <g transform="translate(280, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#ffd700"/>
+    <rect x="-15" y="-5" width="30" height="25" fill="#8b7355"/>
+    <ellipse cx="0" cy="30" rx="20" ry="25" fill="#ffeb3b"/>
+    <rect x="-8" y="55" width="16" height="20" fill="#8b7355"/>
+    <text x="0" y="95" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">ELEMENTARY</text>
+    <text x="0" y="115" font-size="11" text-anchor="middle" fill="#333">Read well by end of third grade</text>
+  </g>
+  
+  <!-- Person 3: Middle School -->
+  <g transform="translate(460, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#ff6347"/>
+    <ellipse cx="0" cy="15" rx="20" ry="30" fill="#90ee90"/>
+    <rect x="-8" y="45" width="16" height="20" fill="#4169e1"/>
+    <text x="0" y="95" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">MIDDLE SCHOOL</text>
+    <text x="0" y="115" font-size="11" text-anchor="middle" fill="#333">Pass important courses</text>
+  </g>
+  
+  <!-- Person 4: High School -->
+  <g transform="translate(640, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#9370db"/>
+    <polygon points="0,-5 -15,20 15,20" fill="#4169e1"/>
+    <ellipse cx="0" cy="35" rx="20" ry="25" fill="#4169e1"/>
+    <rect x="-8" y="60" width="16" height="20" fill="#333"/>
+    <text x="0" y="100" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">HIGH SCHOOL</text>
+    <text x="0" y="120" font-size="11" text-anchor="middle" fill="#333">Stay on track for graduation</text>
+  </g>
+  
+  <!-- Person 5: College -->
+  <g transform="translate(820, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#ff7f50"/>
+    <polygon points="0,-5 -12,15 12,15" fill="#000"/>
+    <ellipse cx="0" cy="30" rx="20" ry="28" fill="#000"/>
+    <rect x="-8" y="58" width="16" height="20" fill="#333"/>
+    <text x="0" y="100" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">COLLEGE</text>
+    <text x="0" y="120" font-size="11" text-anchor="middle" fill="#333">Earn their degrees</text>
+  </g>
+  
+  <!-- Person 6: Workers -->
+  <g transform="translate(1000, 150)">
+    <circle cx="0" cy="-20" r="15" fill="#1e90ff"/>
+    <polygon points="0,-5 -12,15 12,15" fill="#000"/>
+    <rect x="-18" y="15" width="36" height="25" fill="#800000"/>
+    <rect x="-10" y="40" width="8" height="20" fill="#d2691e"/>
+    <rect x="2" y="40" width="8" height="20" fill="#d2691e"/>
+    <text x="0" y="90" font-size="14" font-weight="bold" text-anchor="middle" fill="#000">WORKERS</text>
+    <text x="0" y="110" font-size="11" text-anchor="middle" fill="#333">Succeed in their jobs</text>
+  </g>
+  
+  <!-- Hashtag -->
+  <text x="1100" y="370" font-size="16" font-weight="bold" text-anchor="end" fill="#000">#SCHOOLEVERYDAY</text>
+</svg>
